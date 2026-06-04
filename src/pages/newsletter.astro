@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Newsletter | Onda Up">
+  <section class="page-title page-section">
+    <div class="section-inner">
+      <p class="eyebrow">Newsletter</p>
+      <h1>Lettere dal cantiere</h1>
+      <p class="lede">
+        Il punto di ingresso principale di Onda Up: una newsletter per seguire il percorso,
+        non una promessa di metodo universale.
+      </p>
+    </div>
+  </section>
+  <section class="prose page-section">
+    <p>
+      Qui andra l archivio ragionato della newsletter, insieme al form di iscrizione e a una
+      presentazione piu precisa del ritmo editoriale.
+    </p>
+    <form
+      class="buttondown-form"
+      action="https://buttondown.email/api/emails/embed-subscribe/morgan_tiozzo"
+      method="post"
+      target="popupwindow"
+    >
+      <label for="newsletter-email">Email</label>
+      <input id="newsletter-email" type="email" name="email" autocomplete="email" placeholder="nome@email.it" required />
+      <button type="submit">Iscriviti</button>
+      <p class="form-note">
+        Iscrivendoti riceverai la newsletter Onda Up tramite Buttondown. Puoi disiscriverti in ogni momento.
+        Leggi l <a href="/privacy/">informativa privacy</a>.
+      </p>
+    </form>
+  </section>
+</BaseLayout>

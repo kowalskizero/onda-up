@@ -1,0 +1,81 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Onda Up | Reinventarsi con l AI senza diventare guru"
+  description="Onda Up e il diario editoriale di Morgan sulla reinvenzione professionale con l AI."
+>
+  <section class="hero page-section">
+    <div class="hero-inner hero-grid">
+      <div>
+        <p class="eyebrow">Newsletter editoriale personale</p>
+        <h1>Onda Up</h1>
+        <p class="hero-copy">
+          Reinventarsi professionalmente con l AI, mentre succede. Raccontato da Morgan,
+          50 anni, con curiosita pratica e senza tono da guru.
+        </p>
+      </div>
+
+      <aside class="newsletter-box" aria-labelledby="newsletter-title">
+        <h2 id="newsletter-title">Lettere dal cantiere</h2>
+        <p>
+          Una newsletter per seguire esperimenti, dubbi, strumenti e decisioni
+          mentre prendono forma.
+        </p>
+        <form
+          class="buttondown-form"
+          action="https://buttondown.email/api/emails/embed-subscribe/morgan_tiozzo"
+          method="post"
+          target="popupwindow"
+        >
+          <label for="bd-email">Email</label>
+          <input id="bd-email" type="email" name="email" autocomplete="email" placeholder="nome@email.it" required />
+          <button type="submit">Ricevi Onda Up</button>
+          <p class="form-note">
+            Iscrivendoti riceverai la newsletter Onda Up tramite Buttondown. Puoi disiscriverti in ogni momento.
+            Leggi l <a href="/privacy/">informativa privacy</a>.
+          </p>
+        </form>
+      </aside>
+    </div>
+  </section>
+
+  <section class="page-section">
+    <div class="section-inner split">
+      <p class="section-kicker">Direzione</p>
+      <div>
+        <h2>Non una guida definitiva. Un percorso pubblico.</h2>
+        <p class="lede">
+          Onda Up parte da una domanda concreta: cosa succede quando una persona adulta,
+          con esperienza e identita professionale gia formate, decide di imparare a
+          lavorare con l AI senza vendersi una trasformazione istantanea?
+        </p>
+        <div class="cta-row">
+          <a class="text-link" href="/newsletter/">Leggi la newsletter</a>
+          <a class="text-link secondary" href="/chi-sono/">Chi scrive</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-section">
+    <div class="section-inner split">
+      <p class="section-kicker">In programma</p>
+      <div class="editorial-list">
+        <article class="editorial-item">
+          <h3>Articoli</h3>
+          <p>Note lunghe, riflessioni e pezzi piu costruiti sulla reinvenzione professionale.</p>
+        </article>
+        <article class="editorial-item">
+          <h3>Newsletter</h3>
+          <p>Il centro del progetto: aggiornamenti periodici, personali, non performativi.</p>
+        </article>
+        <article class="editorial-item">
+          <h3>Esperimenti</h3>
+          <p>Prove con strumenti, piccoli progetti, prototipi e apprendimenti sul campo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

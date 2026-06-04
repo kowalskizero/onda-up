@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('articoli'))
+  .filter((post) => !post.data.draft)
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+
+const getSlug = (id: string) => id.replace(/\.(md|mdx)$/, '');
+---
+
+<BaseLayout title="Articoli | Onda Up">
+  <section class="page-title page-section">
+    <div class="section-inner">
+      <p class="eyebrow">Articoli</p>
+      <h1>Note lunghe</h1>
+      <p class="lede">Riflessioni meno immediate della newsletter, quando un tema chiede piu spazio.</p>
+    </div>
+  </section>
+  <section class="page-section">
+    <div class="section-inner editorial-list">
+      {
+        posts.length > 0 ? (
+          posts.map((post) => (
+            <article class="editorial-item">
+              <h3><a href={`/articoli/${getSlug(post.id)}/`}>{post.data.title}</a></h3>
+              <p>{post.data.description}</p>
+            </article>
+          ))
+        ) : (
+          <article class="editorial-item">
+            <h3>In preparazione</h3>
+            <p>Qui compariranno gli articoli scritti in MDX dentro la collezione contenuti.</p>
+          </article>
+        )
+      }
+    </div>
+  </section>
+</BaseLayout>
