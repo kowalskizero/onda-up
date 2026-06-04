@@ -1,0 +1,17 @@
+{
+  "name": "onda-up",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.9",
+    "@astrojs/mdx": "^6.0.2",
+    "astro": "^6.4.4",
+    "typescript": "^6.0.3"
+  }
+}
